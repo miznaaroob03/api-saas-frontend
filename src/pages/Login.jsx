@@ -14,7 +14,7 @@ const Login = () => {
     e.preventDefault();
     try {
       // 1. Send data to your Backend
-      const res = await axios.post('http://localhost:5000/api/auth/login', formData);
+      const res = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/login`, formData);
       
       // 2. Save the token so the Dashboard can find it
       localStorage.setItem('token', res.data.token);

@@ -16,7 +16,7 @@ export const UsageView = () => {
         // 1. Check if token exists
         console.log("Current Token:", token); 
 
-        const res = await axios.get('http://localhost:5000/api/usage', {
+        const res = await axios.get(`${import.meta.env.VITE_API_URL}/api/usage`, {
           headers: { 'x-auth-token': token }
         });
 
